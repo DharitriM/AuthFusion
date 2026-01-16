@@ -1,0 +1,65 @@
+# =========================
+# ENV & SECRETS
+# =========================
+.env
+.env.local
+.env.development
+.env.production
+
+# =========================
+# NODE
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# =========================
+# BACKEND BUILD / CACHE
+# =========================
+dist/
+build/
+coverage/
+
+# =========================
+# FRONTEND (REACT / VITE)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# EDITOR / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# LOGS
+# =========================
+logs/
+*.log
+
+# =========================
+# MONGO / TEMP
+# =========================
+dump/
+tmp/
+
+# =========================
+# RENDER / VERCEL
+# =========================
+.vercel/
+.render/
